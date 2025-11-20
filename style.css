@@ -10,10 +10,23 @@
   height: 100vh;
   display: flex;
   flex-direction: column;
+  position: absolute;
+}
+.main .box {
+  background-color: black;
+  opacity: 0.44;
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  top: 0;
+  z-index: 2;
 }
 .nav {
   display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
 }
 .main .nav img {
-  color: red;
+  width: 9.25rem;
+  height: 2.5rem;
 }
